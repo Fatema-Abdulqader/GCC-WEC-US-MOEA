@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it."
+title: "GCC WEC US-MOEA"
+authors:
+  - family-names: Albalooshi
+    given-names: Fatema A.
+  - family-names: Qader
+    given-names: M. R.
+version: 0.1.0
