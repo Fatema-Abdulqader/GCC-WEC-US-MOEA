@@ -10,7 +10,7 @@ recomputes them from the archives if the ablation outputs were produced by an
 older version of the code.  The script is deterministic: the optimiser archives
 and the scenario sets are reproduced from the country and the seed.
 
-REVISION -- see CHANGES.md: fit_surrogates() now takes the ensemble size
+fit_surrogates() now takes the ensemble size
 (members) and the conformal level (conformal_alpha); the other ablation factors
 (q, retrain_every, lam, n_init) are not surrogate hyperparameters and are no
 longer passed to the fit.
