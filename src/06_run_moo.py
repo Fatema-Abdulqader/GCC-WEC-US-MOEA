@@ -4,7 +4,7 @@
 Runs the multi-objective optimisers on the six GCC WEC problems (five seeds each)
 and stores every archive for indicator computation.
 
-REVISION -- see CHANGES.md
+ 
   * Algorithm set (R1-C2, R1-C3, R1-C4): four direct MOEAs run to convergence,
     six 300-call surrogate-assisted methods (US-MOEA, SAEA-RF, SAEA-GP, EHVI-BO,
     ParEGO, qNEHVI) plus the Matérn-tuned variants of SAEA-GP, EHVI-BO and ParEGO
