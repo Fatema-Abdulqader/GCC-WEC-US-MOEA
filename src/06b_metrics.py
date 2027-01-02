@@ -3,7 +3,7 @@
 ==============
 Compute the indicators of every stored archive on a common, feasible-only basis.
 
-REVISION -- see CHANGES.md, item R1-C5 (and R1-C2 for HV@300)
+ 
   * Objectives are baseline-normalised; every indicator uses feasible designs only
     (g(x) <= 0 for all four constraints).
   * Per-state reference front: non-dominated union of the final feasible fronts of
