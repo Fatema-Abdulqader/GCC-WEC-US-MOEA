@@ -13,7 +13,7 @@ by an adaptive static penalty. Every algorithm returns the archive of
 high-fidelity evaluated points so that indicators can be computed on a common
 basis (number of HF calls, not wall-clock, is the algorithm-level budget).
 
-REVISION -- see CHANGES.md
+ 
   R1-C2  Direct MOEAs run to convergence (HV gain < 0.5 % over the last 500
          evaluations, cap 5,000); HV@300 is read from the same run, so that the
          equal-budget and converged values come from identical trajectories.
