@@ -6,7 +6,7 @@ default configuration (M = 3, q = 10, refit every 20 evaluations, lambda = 0.5,
 n0 = 80, alpha = 0.10) on two contrasting states (Saudi Arabia and Qatar),
 three seeds each: 32 configurations, 192 runs (manuscript Section 4.x).
 
-REVISION -- see CHANGES.md
+
   * total budget 150 HF calls for every configuration (n_iter = (150 - n0) / q),
     as stated in the revised text;
   * US-MOEA now follows Algorithm 1 (bounded lambda rule with lam_max = 2,
