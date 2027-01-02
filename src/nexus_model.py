@@ -3,7 +3,7 @@ nexus_model.py
 ==============
 High-fidelity (HF) water-energy-carbon (WEC) planning model for a GCC state.
 
-REVISION -- see CHANGES.md, item R1-C9 (repairs of the planning model)
+
   (1) Barakah nuclear generation in the UAE: 4.2 GW (2023) / 5.6 GW (2040),
       flat output at 90 % capacity factor, zero-carbon, counted in the firm
       reserve margin and financed at 6,000 USD/kW with 90 USD/(kW-yr) fixed O&M.
