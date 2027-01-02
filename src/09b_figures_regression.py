@@ -4,7 +4,7 @@
 Surrogate accuracy, residual diagnostics, learning curves, uncertainty
 calibration and permutation-importance figures.
 
-REVISION -- see CHANGES.md
+ 
   Fig. 7  learning curves for all eight surrogates (GP RBF / GP Matern added);
   Fig. 8  calibration by model and objective at the 90 % nominal level with the
           nominal level as a dashed line and the conservatism of the stack
