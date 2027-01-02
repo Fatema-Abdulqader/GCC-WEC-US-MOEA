@@ -4,7 +4,7 @@
 Convert experiment outputs into LaTeX tables and numeric macros used in the
 manuscript text, so that every number in the paper traces back to a result file.
 
-REVISION -- see CHANGES.md
+ 
   Table 4   paired Wilcoxon tests on the absolute errors of the 120 held-out
             designs, Holm-adjusted across the 21 comparisons (replaces Diebold-
             Mariano); regression table with GP (RBF) / GP (Matern) / LightGBM;
