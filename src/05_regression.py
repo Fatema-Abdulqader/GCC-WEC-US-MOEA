@@ -6,7 +6,7 @@ designs, 120 held-out designs; 20 test designs per state), including accuracy,
 residual diagnostics, uncertainty calibration, learning curves, permutation
 importance and design-level paired tests.
 
-REVISION -- see CHANGES.md
+ 
   R1-C3  The GP baselines are reported with their kernel: "GP (RBF)" (fixed length
          scale 1, no tuning -- the original default) and "GP (Matérn)" (Matérn 5/2
          ARD + WhiteKernel, marginal likelihood maximised at every fit).
