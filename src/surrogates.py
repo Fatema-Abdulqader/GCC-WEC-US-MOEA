@@ -8,7 +8,7 @@ Design space: 8 continuous decision variables + 6 one-hot country indicators
 (14 inputs). Objectives are expressed as ratios to the country baseline so that
 a single pooled surrogate can serve all six GCC states.
 
-REVISION -- see CHANGES.md, items R1-C3, R1-C7, R1-C8
+ 
   * GPSurrogate: two kernels are now available.  ``kernel="rbf"`` is the original
     default (fixed RBF, length scale 1, no marginal-likelihood tuning); this is the
     "GP (RBF)" row of the regression table and the default GP of SAEA-GP / EHVI-BO /
