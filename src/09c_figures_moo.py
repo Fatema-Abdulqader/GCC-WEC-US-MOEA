@@ -4,7 +4,7 @@
 Pareto fronts, convergence, indicator distributions, runtime, ablation and
 classification figures.
 
-REVISION -- see CHANGES.md
+ 
   Fig. 10/11  feasible-only Pareto fronts (baseline-normalised objectives);
   Fig. 12    feasible HV against the ACTUAL number of HF evaluations on a log
               scale (median and IQR over five seeds); markers at 300 evaluations
